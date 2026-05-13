@@ -1,0 +1,11 @@
+[project]
+name = "marketpulse-ai"
+version = "0.1.0"
+description = "Educational ML project for stock signal research and backtesting."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
