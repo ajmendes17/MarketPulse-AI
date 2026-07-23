@@ -7,8 +7,10 @@ __pycache__/
 .venv/
 venv/
 env/
+*.egg-info/
 data/raw/*.csv
 data/processed/*.csv
+reports/*.csv
+reports/*.json
 reports/figures/*.png
 reports/figures/*.html
-
